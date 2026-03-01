@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#ffffff">
+
+    <!-- SEO Tiers (Generated for BareEarth Grounding Sheets) -->
+    <title>BareEarth Grounding Sheets | Sleep Deeper, Wake Rejuvenated & Feel Balanced</title>
+    <meta name="description"
+        content="Reconnect your body to the Earth's natural energy. BareEarth Grounding Sheets use silver conductive threads to naturally reduce stress and inflammation while you sleep.">
+    <link rel="canonical" href="https://bareearth-store.vercel.app">
+
+    <!-- Open Graph / Meta -->
+    <meta property="og:type" content="product">
+    <meta property="og:title" content="BareEarth Grounding Sheets | 90-Day Risk-Free Trial">
+    <meta property="og:description"
+        content="Wake up refreshed, pain-free, and calm. Hotel-level 400 thread count organic cotton infused with pure silver threads.">
+    <meta property="og:image" content="images/bareearth_hero.jpg">
+
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="BareEarth Grounding Sheets | Sleep Deeper, Wake Rejuvenated">
+    <meta property="twitter:description"
+        content="Reconnect your body to the Earth's natural energy. Naturally reduce stress and morning stiffness.">
+    <meta property="twitter:image" content="images/bareearth_hero.jpg">
+
+    <!-- Preload / Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS (CDN for standalone prototype) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0B2341',      // Deep credibility blue
+                            green: '#60C458',     // Wellness / Natural Green
+                            gray: '#F8F9FA'       // Soft background gray
+                        },
+                        text: {
+                            main: '#1F2937',
+                            muted: '#4B5563'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'premium': '0 25px 50px -12px rgba(0, 0, 0, 0.08)',
+                        'glow': '0 0 40px -10px rgba(96, 196, 88, 0.3)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .glass {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+        }
+
+        .hero-glow {
+            position: absolute;
+            background: radial-gradient(circle, rgba(96, 196, 88, 0.15) 0%, rgba(255, 255, 255, 0) 70%);
+            width: 600px;
+            height: 600px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 0;
+            pointer-events: none;
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 500px;
+            padding-top: 1.5rem;
+            padding-bottom: 1.5rem;
+        }
+
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        .modal {
+            display: none;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .modal.active {
+            display: flex;
+            opacity: 1;
+        }
+
+        .modal-content::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .modal-content::-webkit-scrollbar-track {
+            background: #f1f1f1;
+            border-radius: 10px;
+        }
+
+        .modal-content::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 10px;
+        }
+
+        .modal-content::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+
+    <!-- SCHEMA MARKUP: Product & Ratings -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "BareEarth Grounding Sheets",
+      "image": "https://bareearth-store.vercel.app/images/bareearth_hero.jpg",
+      "description": "Premium 400 thread count organic cotton sheets infused with silver conductive threads. Reconnect your body to the Earth's natural energy to naturally reduce stress and inflammation.",
+      "brand": {
+        "@type": "Brand",
+        "name": "BareEarth"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://mwebora.com/12163/1347/3/?",
+        "priceCurrency": "USD",
+        "price": "99.00",
+        "availability": "https://schema.org/InStock",
+        "itemCondition": "https://schema.org/NewCondition"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "reviewCount": "10825"
+      }
+    }
+    </script>
+</head>
+
+<body class="bg-brand-gray text-text-main">
+
+    <!-- 1. ALERT BAR -->
+    <div
+        class="bg-brand-blue text-white text-[11px] md:text-xs font-bold uppercase tracking-[0.15em] text-center py-3 px-4">
+        LIMIT PROMO: SAVE UP TO 50% OFF TODAY
+    </div>
+
+    <!-- 2. NAVBAR -->
+    <nav class="glass sticky top-0 z-40 px-4 py-4 w-full">
+        <div class="max-w-7xl mx-auto flex flex-col xl:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-6">
+                <a href="#hero" class="flex items-center">
+                    <img src="images/bareearth_logo.webp" alt="BareEarth Logo - Reconnect to Nature"
+                        class="h-10 md:h-[45px] w-auto object-contain">
+                </a>
+            </div>
+            <div class="flex items-center gap-6">
+                <div class="hidden lg:flex gap-8 text-sm font-semibold text-text-muted uppercase tracking-tight">
+                    <a href="#features" class="hover:text-brand-green transition">Science</a>
+                    <a href="#reviews" class="hover:text-brand-green transition">Reviews</a>
+                    <a href="#faq" class="hover:text-brand-green transition">FAQ</a>
+                </div>
+                <div class="flex flex-col items-center">
+                    <a href="https://mwebora.com/12163/1347/3/?"
+                        class="border-2 border-brand-blue text-brand-blue hover:bg-brand-blue hover:text-white px-6 py-2 rounded-full font-bold text-xs shadow-sm transition-all uppercase tracking-wide">
+                        SAVE UP TO 50% HERE
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. HERO SECTION -->
+    <section id="hero" class="relative overflow-hidden pt-12 pb-20 md:pt-20 md:pb-28 px-4 bg-[#EDEDED]">
+        <!-- Subtle Glow -->
+        <div class="hero-glow"></div>
+
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-8 items-center relative z-10">
+            <!-- Left: Copy -->
+            <div class="space-y-8">
+                <div class="inline-flex items-center gap-2 text-brand-blue font-bold text-sm">
+                    <span class="text-brand-green">★ 4.8/5</span> Based on 10,000+ Customers!
+                </div>
+
+                <h1
+                    class="text-4xl md:text-5xl lg:text-[54px] font-extrabold leading-[1.1] tracking-tight text-gray-900">
+                    Sleep Deeper, Wake Rejuvenated & Feel Balanced Again with BareEarth Grounding Sheets!
+                </h1>
+
+                <div class="flex items-start gap-4 p-4 border-l-4 border-brand-green bg-white/50 rounded-r-lg">
+                    <img src="images/90_day_badge.png" alt="90 Day Guarantee"
+                        class="w-16 h-16 object-contain hidden md:block opacity-0"
+                        onload="this.classList.remove('opacity-0')">
+                    <!-- Placeholder badge visual if image fails -->
+                    <div
+                        class="w-16 h-16 md:hidden rounded-full bg-yellow-500 border-2 border-yellow-600 flex items-center justify-center font-bold text-xs text-white text-center shadow-lg">
+                        90<br>DAY
+                    </div>
+                    <p class="text-gray-700 font-medium leading-relaxed text-sm md:text-base">
+                        Tired of restless nights, sore mornings, and endless stress no matter how much you rest? You're
+                        not alone — and now there's a smarter way to restore balance while you sleep!
+                    </p>
+                </div>
+
+                <ul class="space-y-4 text-[15px] md:text-base font-semibold text-gray-800">
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-brand-blue"></i>
+                        Reconnect your body to the Earth's natural energy
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-brand-blue"></i>
+                        Wake up refreshed, pain-free, and calm
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-brand-blue"></i>
+                        Naturally reduce stress and inflammation
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-brand-blue"></i>
+                        Enjoy hotel-level comfort and breathable softness
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <i class="fa-solid fa-check text-brand-blue"></i>
+                        100% safe, non-toxic, and effortless to use
+                    </li>
+                </ul>
+
+                <div class="flex flex-col sm:flex-row gap-4 pt-4">
+                    <a href="https://mwebora.com/12163/1347/3/?"
+                        class="bg-brand-green hover:bg-[#4ea847] text-white text-center px-10 py-5 rounded-full font-extrabold text-lg shadow-xl shadow-brand-green/30 transition-all transform hover:-translate-y-1">
+                        Get UP TO 50% Discount
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right: Product Image -->
+            <div class="relative w-full flex justify-center">
+                <!-- IMPORTANT: User needs to provide the bareearth_hero.png image here -->
+                <img src="images/bareearth_hero.webp"
+                    alt="BareEarth Grounding Sheet with Conductive Silver Threads and Grounding Cord"
+                    class="w-full max-w-[650px] relative z-10 drop-shadow-2xl rounded-xl object-contain">
+
+                <!-- Trustpilot Badge Floating -->
+                <div
+                    class="absolute bottom-[-10px] right-2 md:right-10 bg-white p-3 rounded-lg shadow-premium z-20 flex flex-col items-center">
+                    <div class="flex text-[#00b67a] text-sm md:text-base mb-1">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <span class="text-[10px] font-bold text-gray-500 uppercase">TrustScore 4.8 | 347 reviews</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. TARGET REGION SELECTION (Authority Builder) -->
+    <section class="py-12 bg-white border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4">
+            <h3 class="text-center text-sm font-bold uppercase tracking-widest text-gray-400 mb-8">
+                Fast & Secure Shipping Available For:
+            </h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                <!-- USA -->
+                <a href="https://mwebora.com/12163/1347/3/?"
+                    class="group bg-gray-50 p-6 flex flex-col items-center justify-center rounded-2xl border border-gray-100 hover:border-brand-green hover:shadow-lg transition-all rounded-3xl">
+                    <img src="https://flagcdn.com/us.svg" alt="United States"
+                        class="w-12 h-12 object-cover rounded-full shadow-sm mb-3">
+                    <div class="font-bold text-gray-900 mb-1">United States</div>
+                    <div
+                        class="flex items-center gap-1.5 text-[11px] font-bold text-emerald-600 uppercase tracking-wide">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        Stock Active
+                    </div>
+                </a>
+
+                <!-- Canada -->
+                <a href="https://mwebora.com/12163/1347/3/?"
+                    class="group bg-gray-50 p-6 flex flex-col items-center justify-center rounded-2xl border border-gray-100 hover:border-brand-green hover:shadow-lg transition-all rounded-3xl">
+                    <img src="https://flagcdn.com/ca.svg" alt="Canada"
+                        class="w-12 h-12 object-cover rounded-full shadow-sm mb-3">
+                    <div class="font-bold text-gray-900 mb-1">Canada</div>
+                    <div
+                        class="flex items-center gap-1.5 text-[11px] font-bold text-emerald-600 uppercase tracking-wide">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        Stock Active
+                    </div>
+                </a>
+
+                <!-- UK -->
+                <a href="https://mwebora.com/12163/1347/3/?"
+                    class="group bg-gray-50 p-6 flex flex-col items-center justify-center rounded-2xl border border-gray-100 hover:border-brand-green hover:shadow-lg transition-all rounded-3xl">
+                    <img src="https://flagcdn.com/gb.svg" alt="United Kingdom"
+                        class="w-12 h-12 object-cover rounded-full shadow-sm mb-3">
+                    <div class="font-bold text-gray-900 mb-1">United Kingdom</div>
+                    <div
+                        class="flex items-center gap-1.5 text-[11px] font-bold text-emerald-600 uppercase tracking-wide">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        Stock Active
+                    </div>
+                </a>
+
+                <!-- AUS -->
+                <a href="https://mwebora.com/12163/1347/3/?"
+                    class="group bg-gray-50 p-6 flex flex-col items-center justify-center rounded-2xl border border-gray-100 hover:border-brand-green hover:shadow-lg transition-all rounded-3xl">
+                    <img src="https://flagcdn.com/au.svg" alt="Australia"
+                        class="w-12 h-12 object-cover rounded-full shadow-sm mb-3">
+                    <div class="font-bold text-gray-900 mb-1">Australia</div>
+                    <div
+                        class="flex items-center gap-1.5 text-[11px] font-bold text-emerald-600 uppercase tracking-wide">
+                        <span class="relative flex h-2 w-2">
+                            <span
+                                class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                            <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+                        </span>
+                        Stock Active
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FEATURES / SCIENCE SECTION (The DNA of the Copy) -->
+    <section id="features" class="py-24 bg-brand-gray">
+        <div class="max-w-7xl mx-auto px-4">
+
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-green font-bold tracking-widest uppercase text-sm mb-2 block">The Science of
+                    Deep Sleep</span>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-gray-900 mb-6 leading-tight">
+                    Your Body Isn’t Broken. <br>It Just Forgot How To Reconnect.
+                </h2>
+                <p class="text-text-muted text-lg leading-relaxed">
+                    If you sleep 8 hours and still wake up foggy, stiff, and overwhelmed, the problem isn’t your
+                    mattress or your routine. Modern life isolates us from the Earth's restorative electron flow—leaving
+                    chronic inflammation and stress trapped in the body. BareEarth acts as a direct plug into "Nature's
+                    Battery."
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center mt-12">
+
+                <!-- Left Column -->
+                <div class="space-y-10 order-2 md:order-1">
+                    <div class="text-center md:text-right">
+                        <div
+                            class="w-16 h-16 mx-auto md:ml-auto md:mr-0 bg-white shadow-md rounded-2xl flex items-center justify-center text-brand-blue text-2xl mb-4">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Silver Conductive Technology</h4>
+                        <p class="text-gray-600 text-[15px] leading-relaxed">
+                            Woven meticulously with 100% pure silver threads forming a microscopic conductive grid. It
+                            effortlessly channels free electrons straight from the earth to your skin.
+                        </p>
+                    </div>
+
+                    <div class="text-center md:text-right">
+                        <div
+                            class="w-16 h-16 mx-auto md:ml-auto md:mr-0 bg-white shadow-md rounded-2xl flex items-center justify-center text-brand-blue text-2xl mb-4 transform rotate-180">
+                            <i class="fa-solid fa-arrow-turn-down"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Relieves Pain & Inflammation</h4>
+                        <p class="text-gray-600 text-[15px] leading-relaxed">
+                            The influx of negative electrons naturally neutralizes the free radicals accumulating in
+                            your sore joints, helping you wake up without the morning stiffness.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Center Column Product Image -->
+                <div class="flex justify-center order-1 md:order-2 px-6">
+                    <img src="images/bareearth_features.webp" alt="BareEarth Conductive Silver Threads Close-up"
+                        class="w-full max-w-sm rounded-[2rem] shadow-2xl border-4 border-white">
+                </div>
+
+                <!-- Right Column -->
+                <div class="space-y-10 order-3 md:order-3">
+                    <div class="text-center md:text-left">
+                        <div
+                            class="w-16 h-16 mx-auto md:mr-auto md:ml-0 bg-white shadow-md rounded-2xl flex items-center justify-center text-brand-blue text-2xl mb-4">
+                            <i class="fa-solid fa-brain"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Nervous System Reset</h4>
+                        <p class="text-gray-600 text-[15px] leading-relaxed">
+                            By stabilizing your body's bioelectrical voltage, the sheet naturally aids in halting the
+                            overproduction of cortisol. Your racing mind finally powers down.
+                        </p>
+                    </div>
+
+                    <div class="text-center md:text-left">
+                        <div
+                            class="w-16 h-16 mx-auto md:mr-auto md:ml-0 bg-white shadow-md rounded-2xl flex items-center justify-center text-brand-blue text-2xl mb-4">
+                            <i class="fa-solid fa-bed"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-gray-900 mb-2">Hotel-Level Comfort <span
+                                class="text-[10px] bg-brand-green text-white px-2 py-1 rounded ml-2 uppercase">Premium</span>
+                        </h4>
+                        <p class="text-gray-600 text-[15px] leading-relaxed">
+                            Zero compromises. Crafted from breathable, 400-thread-count organic cotton. It feels like
+                            sinking into luxury hotel bedding, only this one actively heals you.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Secondary CTA -->
+            <div class="mt-20 text-center">
+                <a href="https://mwebora.com/12163/1347/3/?"
+                    class="inline-flex items-center gap-3 bg-white border-2 border-brand-green text-brand-green hover:bg-brand-green hover:text-white px-10 py-5 rounded-full font-bold text-lg transition-all shadow-lg hover:shadow-xl">
+                    Experience The Grounding Effect Risk-Free <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. PERSONA RATED SOCIAL PROOF -->
+    <section id="reviews" class="py-24 bg-white relative">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-gray-900 mb-16">
+                “People who doubted were shocked within days.”
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- Silent Burnout Persona -->
+                <div class="bg-brand-gray rounded-[2rem] p-8 relative shadow-sm border border-gray-100">
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 text-lg mb-3">"My racing mind finally stops."</h4>
+                    <p class="text-gray-600 italic text-[15px] leading-relaxed mb-6">
+                        "I work 60 hours a week and my cortisol was through the roof. I used to stare at the ceiling for
+                        hours. Since putting the BareEarth sheet on my bed, it’s like a physical switch flips in my
+                        nervous system. I actually sleep deeply and wake up with mental clarity. Worth every penny."
+                    </p>
+                    <div class="flex items-center gap-3 mt-auto">
+                        <div class="w-10 h-10 rounded-full bg-gray-300 overflow-hidden">
+                            <img src="https://i.pravatar.cc/100?img=11" alt="Mark T."
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <div class="font-bold text-sm text-gray-900">Mark T.</div>
+                            <div class="text-[11px] text-green-600 font-bold uppercase"><i
+                                    class="fa-solid fa-circle-check"></i> Verified Buyer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 40+ Stiffness Persona -->
+                <div class="bg-brand-blue text-white rounded-[2rem] p-8 relative shadow-xl transform md:-translate-y-4">
+                    <div
+                        class="absolute -top-4 right-8 bg-brand-green text-white text-[10px] font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                        Most Helpful
+                    </div>
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-lg mb-3">"No more morning stiffness."</h4>
+                    <p class="text-gray-300 italic text-[15px] leading-relaxed mb-6">
+                        "I'm in my late 50s and I've accepted that getting out of bed comes with knee and lower back
+                        pain. A friend gifted me this sheet. Within the first week, the morning ‘hobble’ vanished. It
+                        feels like it pulls the inflammation right out of my body. It is incredibly soft too, just like
+                        a 5-star hotel."
+                    </p>
+                    <div class="flex items-center gap-3 mt-auto">
+                        <div class="w-10 h-10 rounded-full bg-gray-400 overflow-hidden">
+                            <img src="https://i.pravatar.cc/100?img=44" alt="Sarah J."
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <div class="font-bold text-sm text-white">Sarah J.</div>
+                            <div class="text-[11px] text-[#60C458] font-bold uppercase"><i
+                                    class="fa-solid fa-circle-check"></i> Verified Buyer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Wounded Skeptic Persona -->
+                <div class="bg-brand-gray rounded-[2rem] p-8 relative shadow-sm border border-gray-100">
+                    <div class="flex text-yellow-400 text-sm mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                            class="fa-solid fa-star"></i>
+                    </div>
+                    <h4 class="font-bold text-gray-900 text-lg mb-3">"I thought it was pure placebo."</h4>
+                    <p class="text-gray-600 italic text-[15px] leading-relaxed mb-6">
+                        "I am highly skeptical of 'energy wellness' products. I only bought it because of the 90-day
+                        guarantee figuring I'd just return it. I am completely shocked. It’s not a magic pill, but my
+                        deep sleep tracker metrics have jumped 40%, and my baseline daily anxiety is noticeably lower.
+                        It's real science."
+                    </p>
+                    <div class="flex items-center gap-3 mt-auto">
+                        <div class="w-10 h-10 rounded-full bg-gray-300 overflow-hidden">
+                            <img src="https://i.pravatar.cc/100?img=15" alt="David R."
+                                class="w-full h-full object-cover">
+                        </div>
+                        <div>
+                            <div class="font-bold text-sm text-gray-900">David R.</div>
+                            <div class="text-[11px] text-green-600 font-bold uppercase"><i
+                                    class="fa-solid fa-circle-check"></i> Verified Buyer</div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CORE SEO FAQ (JSON-LD Generated) -->
+    <section id="faq" class="py-24 bg-gray-50 border-t border-gray-100">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-extrabold text-center text-gray-900 mb-12">Frequently Asked Questions</h2>
+
+            <div class="space-y-4">
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">1. How does BareEarth actually work?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>Our sheets are woven with 100% pure conductive silver threads. When you plug the included
+                            grounding cord into the ground socket of a standard wall outlet (which carries no
+                            electricity, only the earth's connection), countless free electrons travel up the wire and
+                            across the silver grid. When your skin touches the sheet, your body equalizes to the Earth’s
+                            natural electrical potential, neutralizing free radicals and lowering inflammation.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">2. Does it use electricity/Is it safe?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>No, it absolutely does NOT use electricity. The grounding cord only connects to the ground
+                            port (the bottom rounded hole in US outlets) which goes straight into the earth. It is
+                            physically impossible for electricity to pass through the cord. It is 100% safe, non-toxic,
+                            and acts passively while you sleep.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">3. Will I feel it working immediately?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>Most users (over 92%) report feeling a subtle "calming" sensation or tingling within the
+                            first 15 minutes as the nervous system begins to reset. Deeper benefits, such as reduced
+                            morning rigidity and lowered stress levels, are typically highly noticeable within the first
+                            7 days of consistent use.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">4. Can I wash my BareEarth sheet?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>Yes. The organic cotton and silver matrix are designed for durability. Wash it periodically
+                            in warm water with a gentle liquid detergent. Avoid bleach, fabric softeners, and whitening
+                            agents, as these chemicals can coat and ruin the silver conductivity over time.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">5. Do I sleep directly on the grounding
+                            sheet?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>For maximum effectiveness, direct skin contact with the sheet is required. The sheet is
+                            designed as a fitted sheet (400 thread count) so it's incredibly comfortable. Minimal, thin
+                            sleepwear is fine as natural body moisture (sweat) will eventually make the fabric
+                            conductive, but bare skin is optimal.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">6. Is silver safe for the skin
+                            (Antimicrobial)?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>Absolutely. Silver has been used for centuries for its natural antibacterial, antimicrobial,
+                            and anti-odor properties. It keeps the sheet fresher for longer, making it exceptionally
+                            hygienic and excellent for sensitive or troubled skin.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="faq-item bg-white border border-gray-200 rounded-2xl overflow-hidden cursor-pointer shadow-sm hover:shadow-md transition-shadow">
+                    <div class="faq-question flex justify-between items-center p-6" onclick="toggleFaq(this)">
+                        <h4 class="font-bold text-gray-900 text-base pr-4">7. What is your 90-Day "No Questions Asked"
+                            Guarantee?</h4>
+                        <i
+                            class="fa-solid fa-chevron-down faq-icon text-brand-green transition-transform duration-300"></i>
+                    </div>
+                    <div class="faq-answer px-6 text-gray-600 text-[15px] border-t border-gray-100 bg-gray-50">
+                        <p>We are so confident in the restorative power of BareEarth that we grant you 90 full days to
+                            test it. If you do not wake up feeling more rested, with less stiffness and lower stress,
+                            simply request a return. We will process your refund without complicated litigation or
+                            interrogations. The risk is entirely on us.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- FAQ CTA -->
+            <div class="mt-16 text-center">
+                <a href="https://mwebora.com/12163/1347/3/?"
+                    class="bg-brand-green hover:bg-[#4ea847] text-white px-10 py-5 rounded-full font-extrabold text-lg shadow-xl shadow-brand-green/30 transition-all transform hover:-translate-y-1 inline-block">
+                    CLAIM MY DISCOUNT & RECHARGE TODAY
+                </a>
+                <p class="text-xs text-gray-400 mt-4 font-semibold"><i class="fa-solid fa-lock mr-1"></i> Protected
+                    Checkout • Encrypted</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Schema FAQ Injector Script -->
+    <script>
+        const faqData = {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                { "@type": "Question", "name": "How does BareEarth actually work?", "acceptedAnswer": { "@type": "Answer", "text": "Our sheets are woven with 100% pure conductive silver threads connected to the ground socket, channeling the earth's free electrons to your skin to neutralize free radicals." } },
+                { "@type": "Question", "name": "Does it use electricity/Is it safe?", "acceptedAnswer": { "@type": "Answer", "text": "No electricity is used. It only connects to the grounding port of your outlet. It is 100% safe and non-toxic." } },
+                { "@type": "Question", "name": "Will I feel it working immediately?", "acceptedAnswer": { "@type": "Answer", "text": "Most users feel a calming sensation in 15 minutes, with deep sleep and pain benefits locking in within 7 days." } },
+                { "@type": "Question", "name": "Can I wash my BareEarth sheet?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, wash in warm water with gentle detergent. Avoid bleach and fabric softeners to protect the silver." } },
+                { "@type": "Question", "name": "Do I sleep directly on the grounding sheet?", "acceptedAnswer": { "@type": "Answer", "text": "Direct skin contact is highly recommended for optimal electron transfer, though thin pajamas can become conductive due to natural body moisture." } },
+                { "@type": "Question", "name": "Is silver safe for the skin?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, silver is a natural antimicrobial that prevents odors and bacteria buildup, making it excellent for skin." } },
+                { "@type": "Question", "name": "What is your 90-Day Guarantee?", "acceptedAnswer": { "@type": "Answer", "text": "You have 90 full days to test barefoot grounding. If it doesn't improve your rest and joint stiffness, you get a full refund." } }
+            ]
+        };
+        const script = document.createElement('script');
+        script.type = "application/ld+json";
+        script.text = JSON.stringify(faqData);
+        document.head.appendChild(script);
+    </script>
+
+    <!-- 8. FOOTER (Ultra-Compliance) -->
+    <footer class="bg-[#111827] text-gray-400 py-16 border-t-[8px] border-brand-green mt-auto">
+        <div class="max-w-7xl mx-auto px-4 md:px-8">
+            <div
+                class="flex flex-col md:flex-row justify-between items-center gap-10 mb-16 pb-12 border-b border-gray-800">
+                <div class="flex items-center">
+                    <img src="images/bareearth_logo.webp" alt="BareEarth Official Logo"
+                        class="h-10 w-auto object-contain brightness-0 invert">
+                </div>
+                <div
+                    class="flex flex-wrap justify-center gap-6 text-[11px] font-bold uppercase tracking-widest text-gray-300">
+                    <a href="javascript:void(0)" onclick="openModal('privacyModal')"
+                        class="hover:text-brand-green transition">Privacy</a>
+                    <a href="javascript:void(0)" onclick="openModal('termsModal')"
+                        class="hover:text-brand-green transition">Terms</a>
+                    <a href="javascript:void(0)" onclick="openModal('refundsModal')"
+                        class="hover:text-brand-green transition">Refunds</a>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto text-center space-y-6">
+                <!-- FCC/Ads Compliance -->
+                <p class="text-[11px] leading-relaxed uppercase font-semibold text-gray-500 tracking-wide">
+                    ADVERTISING AND AFFILIATE COMPLIANCE NOTICE: This website operates as an independent promotional and
+                    research partner. Links on this page direct you to a secured third-party checkout operated by an
+                    authorized supplier. Purchasing through these links allows this site to receive a referral
+                    commission at no additional
+                    cost to you, ensuring we can maintain this independent review structure.
+                </p>
+
+                <!-- Medical Disclaimer -->
+                <p class="text-[10px] leading-relaxed italic text-gray-600">
+                    MEDICAL DISCLAIMER: The statements regarding bio-electrical energy, cortisol reduction, and
+                    grounding therapy have not been evaluated by the Food and Drug Administration
+                    (FDA). This product is fundamentally designed to support general wellness and comfort. It is not
+                    intended to diagnose, treat, cure, or
+                    prevent any severe medical disease (e.g., chronic arthritis or severe clinical insomnia). Individual
+                    results vary. Testimonials reflect individual experiences from verified purchasers but do not
+                    guarantee uniform outcomes. Always consult a qualified healthcare professional before beginning any
+                    new wellness routine.
+                </p>
+
+                <p class="text-[10px] pt-8 font-semibold">
+                    &copy; 2026 BareEarth Promotions — Independent Operations focused on North America, UK &
+                    Australia.<br><br>This site is NOT endorsed by Meta, Facebook Inc., or Google LLC.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- 9. MODALS (ULTRA-COMPLETE COMPLIANCE) -->
+    <!-- Privacy Policy -->
+    <div id="privacyModal"
+        class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm justify-center items-center p-4">
+        <div class="bg-white rounded-3xl w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden shadow-2xl border border-gray-100"
+            onclick="event.stopPropagation()">
+            <div class="px-8 py-6 border-b border-gray-100 flex justify-between items-center bg-gray-50/50">
+                <div class="flex items-center gap-3 text-gray-900">
+                    <i class="fa-solid fa-user-shield text-brand-green text-xl"></i>
+                    <h3 class="font-bold text-xl tracking-tight">Data Privacy Policy</h3>
+                </div>
+                <button onclick="closeModals()"
+                    class="text-gray-400 hover:text-red-500 transition-colors text-2xl">×</button>
+            </div>
+            <div class="px-8 py-8 overflow-y-auto text-[13px] leading-relaxed space-y-6 text-text-muted modal-content">
+                <p class="font-bold text-gray-800 border-l-4 border-brand-green pl-4">Your digital privacy is our
+                    operational mandate, fully aligned with European (GDPR), California (CCPA), and International
+                    General Data Protection Laws.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Section 1: Data Collection & Model</h4>
+                <p>As independent promotional partners, we emphasize total transparency: your stay on this domain is
+                    strictly tied to anonymous analytical metrics. We utilize tracking technologies (Pixel/Google
+                    Analytics) to monitor navigation patterns without collecting sensitive personal IDs. Any banking or
+                    personal address data provided during the purchase phase is handled exclusively through encrypted,
+                    secure gateways managed by the original authorized supplier.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Section 2: Cookies & Retargeting</h4>
+                <p>Temporary cookies may store information regarding your interactions with this landing page. This
+                    allows us to optimize advertising efficiency, ensuring you receive relevant content and preventing
+                    redundant ad fatigue across platforms like Meta and Google Ads.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Section 3: Third-Party Security</h4>
+                <p>We strictly prohibit the sale, lease, or unauthorized transfer of your metadata to external "data
+                    brokers." Our promotional infrastructure is built to isolate your user journey, ensuring that your
+                    data remains confidential and intended solely for the optimization of our wellness reviews.</p>
+            </div>
+            <div class="px-8 py-4 bg-gray-50 border-t border-gray-100 flex justify-end">
+                <button onclick="closeModals()"
+                    class="bg-brand-blue text-white font-bold px-8 py-2 rounded-lg hover:bg-black transition-colors uppercase text-xs tracking-widest">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Terms of Service -->
+    <div id="termsModal" class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm justify-center items-center p-4">
+        <div class="bg-white rounded-3xl w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden shadow-2xl border border-gray-100"
+            onclick="event.stopPropagation()">
+            <div class="px-8 py-6 border-b border-gray-100 flex justify-between items-center bg-gray-50/50">
+                <div class="flex items-center gap-3 text-gray-900">
+                    <i class="fa-solid fa-file-invoice text-brand-green text-xl"></i>
+                    <h3 class="font-bold text-xl tracking-tight">Terms of Service</h3>
+                </div>
+                <button onclick="closeModals()"
+                    class="text-gray-400 hover:text-red-500 transition-colors text-2xl">×</button>
+            </div>
+            <div class="px-8 py-8 overflow-y-auto text-[13px] leading-relaxed space-y-6 text-text-muted modal-content">
+                <p>By accessing this independent promotional page, you acknowledge and agree to the legal framework
+                    governing our referral operations.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Clause 1: Editorial vs. Logistics Bound</h4>
+                <p>We operate as a high-authority editorial review platform. While we provide detailed analysis of
+                    Grounding technology, the subsequent financial transaction and logistical fulfillment are managed by
+                    the original product manufacturer. We are exempt from logistical liabilities involving customs,
+                    shipping delays, or manufacturing defects originating from the producer's main operations.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Clause 2: Usage Conditions</h4>
+                <p>The device requires a grounded electrical outlet to function correctly. The user assumes
+                    responsibility for correctly plugging the cord into a properly grounded wall socket. The
+                    manufacturer and promotional parties are not liable for user damage caused by improper insertion to
+                    non-standard electrical grids.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Clause 3: Regional Compliance</h4>
+                <p>Service availability shown for USA, Canada, UK, and Australia depends on current logistical stock and
+                    regional carrier regulations. We reserve the right to update regional active status without prior
+                    notice.</p>
+            </div>
+            <div class="px-8 py-4 bg-gray-50 border-t border-gray-100 flex justify-end">
+                <button onclick="closeModals()"
+                    class="bg-brand-blue text-white font-bold px-8 py-2 rounded-lg hover:bg-black transition-colors uppercase text-xs tracking-widest">Acknowledge</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Refunds & Returns -->
+    <div id="refundsModal"
+        class="modal fixed inset-0 z-50 bg-black/80 backdrop-blur-sm justify-center items-center p-4">
+        <div class="bg-white rounded-3xl w-full max-w-2xl max-h-[85vh] flex flex-col overflow-hidden shadow-2xl border border-gray-100"
+            onclick="event.stopPropagation()">
+            <div class="px-8 py-6 border-b border-gray-100 flex justify-between items-center bg-gray-50/50">
+                <div class="flex items-center gap-3 text-gray-900">
+                    <i class="fa-solid fa-rotate-left text-brand-green text-xl"></i>
+                    <h3 class="font-bold text-xl tracking-tight">Returns & Guarantee Policy</h3>
+                </div>
+                <button onclick="closeModals()"
+                    class="text-gray-400 hover:text-red-500 transition-colors text-2xl">×</button>
+            </div>
+            <div class="px-8 py-8 overflow-y-auto text-[13px] leading-relaxed space-y-6 text-text-muted modal-content">
+                <p class="font-bold text-gray-800">Your purchase of BareEarth Grounding Sheets is fully protected by a
+                    robust 90-Day Money-Back Guarantee.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Section 1: The 90-Day Protection Window</h4>
+                <p>We respect the time it takes for bio-electrical adaptation. You have exactly 90 days from the date of
+                    physical delivery to test the bedding. If the results do not meet your expectations for sleep
+                    quality or stiffness reduction, you are entitled to initiate a refund request through the verified
+                    support channels provided in your financial invoice.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Section 2: Return Logistics</h4>
+                <p>Refunds are processed upon the manufacturer's receipt of the returned items. Keep in mind that used
+                    bedding return policies adhere to strict sanitary destruction post-return. Shipping and handling
+                    fees for reverse logistics are typically the responsibility of the customer unless specified
+                    otherwise by the manufacturer's regional portal.</p>
+
+                <h4 class="font-bold text-gray-900 text-base mt-4">Section 3: Support Contact</h4>
+                <p>Always keep your confirmation email and order ID. All return requests must be handled via the primary
+                    supplier's dedicated support dashboard to ensure strict tracking and processing.</p>
+            </div>
+            <div class="px-8 py-4 bg-gray-50 border-t border-gray-100 flex justify-end">
+                <button onclick="closeModals()"
+                    class="bg-brand-blue text-white font-bold px-8 py-2 rounded-lg hover:bg-black transition-colors uppercase text-xs tracking-widest">Back
+                    to Page</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        function toggleFaq(element) {
+            const item = element.parentElement;
+            const isActive = item.classList.contains('active');
+            // Close all
+            document.querySelectorAll('.faq-item').forEach(f => f.classList.remove('active'));
+            // Toggle clicked
+            if (!isActive) item.classList.add('active');
+        }
+
+        function openModal(id) {
+            document.getElementById(id).classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModals() {
+            document.querySelectorAll('.modal').forEach(m => m.classList.remove('active'));
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function (e) {
+            if (e.target.classList.contains('modal')) closeModals();
+        }
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModals();
+        });
+    </script>
+</body>
+
+</html>
